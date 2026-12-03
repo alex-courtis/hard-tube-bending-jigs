@@ -6,4 +6,6 @@
 
 ## plugs
 
+<img width="3801" height="1128" alt="PXL_20261203_060755323" src="https://github.com/user-attachments/assets/a4ec0a59-0f85-4107-8ce8-bcab586821f7" />
+
 <img width="2268" height="2493" alt="PXL_20250817_025620334" src="https://github.com/user-attachments/assets/6b19d082-b179-49b4-99bd-9048a465fea4" />
