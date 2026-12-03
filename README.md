@@ -1,18 +1,9 @@
-# hard-tube-bending-jigs
+## hard-tube-bending-jigs
 
-## Printing
+| Source | Rendered | Product | Sample Usage |
+| - | - | - | - |
+| [.scad](https://github.com/alex-courtis/hard-tube-bending-jigs/blob/master/bends.scad)<br>[.json](https://github.com/alex-courtis/hard-tube-bending-jigs/blob/master/bends.json) | <img src="https://github.com/user-attachments/assets/582f872c-d17b-4cce-b6bc-21cdf33d97d3" /> | <img src="https://github.com/user-attachments/assets/7037761e-3751-4d6e-96e2-92821c591a4f" /> | <img width="400" src="https://github.com/user-attachments/assets/663f55bb-f1e1-4322-adee-f58b320a8ac2" /> |
 
-1. No infill: the walls are small and the tube groove must be smooth
-2. Concentric top surface pattern: smooth bending surface
-3. ABS or similar high temperature: avoid sticking to the tube
+## plugs
 
-## Single Bends
-
-Generate `.stl` with [openscad](https://openscad.org) or similar:
-
-1. Set parameters in `single.scad`
-2. Set `top = false`
-3. Generate `bottom.stl`
-4. Set `top = true`
-5. Generate `top.stl`
-
+<img width="2268" height="2493" alt="PXL_20250817_025620334" src="https://github.com/user-attachments/assets/6b19d082-b179-49b4-99bd-9048a465fea4" />
